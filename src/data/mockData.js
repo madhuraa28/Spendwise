@@ -1,0 +1,45 @@
+export const CATEGORIES = [
+  { name: "Food & Dining", color: "emerald", icon: "UtensilsCrossed" },
+  { name: "Travel", color: "blue", icon: "Plane" },
+  { name: "Bills & Utilities", color: "amber", icon: "Zap" },
+  { name: "Shopping", color: "purple", icon: "ShoppingBag" },
+  { name: "Entertainment", color: "pink", icon: "Music" },
+  { name: "Healthcare", color: "cyan", icon: "Heart" },
+  { name: "Transport", color: "orange", icon: "Car" },
+  { name: "Salary", color: "emerald", icon: "Banknote" },
+  { name: "Freelance", color: "blue", icon: "Laptop" },
+  { name: "Investment", color: "purple", icon: "TrendingUp" },
+];
+
+export const initialTransactions = [
+  { id: 1, date: "2026-04-01", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 2, date: "2026-04-01", description: "Rent Payment", amount: 1200, category: "Bills & Utilities", type: "expense" },
+  { id: 3, date: "2026-04-02", description: "Grocery Shopping", amount: 85.50, category: "Food & Dining", type: "expense" },
+  { id: 4, date: "2026-04-02", description: "Netflix Subscription", amount: 15.99, category: "Entertainment", type: "expense" },
+  { id: 5, date: "2026-04-03", description: "Freelance Project", amount: 1500, category: "Freelance", type: "income" },
+  { id: 6, date: "2026-03-28", description: "Flight to NYC", amount: 320, category: "Travel", type: "expense" },
+  { id: 7, date: "2026-03-27", description: "Doctor Visit", amount: 150, category: "Healthcare", type: "expense" },
+  { id: 8, date: "2026-03-25", description: "New Headphones", amount: 249.99, category: "Shopping", type: "expense" },
+  { id: 9, date: "2026-03-24", description: "Uber Rides", amount: 42, category: "Transport", type: "expense" },
+  { id: 10, date: "2026-03-22", description: "Investment Dividend", amount: 320, category: "Investment", type: "income" },
+  { id: 11, date: "2026-03-20", description: "Restaurant Dinner", amount: 65, category: "Food & Dining", type: "expense" },
+  { id: 12, date: "2026-03-18", description: "Electricity Bill", amount: 95, category: "Bills & Utilities", type: "expense" },
+  { id: 13, date: "2026-03-15", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 14, date: "2026-03-14", description: "Coffee & Snacks", amount: 28.50, category: "Food & Dining", type: "expense" },
+  { id: 15, date: "2026-03-12", description: "Concert Tickets", amount: 120, category: "Entertainment", type: "expense" },
+  { id: 16, date: "2026-03-10", description: "Freelance Design Work", amount: 800, category: "Freelance", type: "income" },
+  { id: 17, date: "2026-03-08", description: "Gas Station", amount: 55, category: "Transport", type: "expense" },
+  { id: 18, date: "2026-03-05", description: "Online Shopping", amount: 189.99, category: "Shopping", type: "expense" },
+  { id: 19, date: "2026-03-03", description: "Internet Bill", amount: 65, category: "Bills & Utilities", type: "expense" },
+  { id: 20, date: "2026-03-01", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+];
+
+export const monthlyData = [
+  { month: "Oct", income: 5800, expenses: 3200 },
+  { month: "Nov", income: 6200, expenses: 3800 },
+  { month: "Dec", income: 7500, expenses: 4100 },
+  { month: "Jan", income: 5900, expenses: 3400 },
+  { month: "Feb", income: 6700, expenses: 3900 },
+  { month: "Mar", income: 11520, expenses: 2716.48 },
+  { month: "Apr", income: 6700, expenses: 1301.49 },
+];
